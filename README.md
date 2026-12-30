@@ -1,8 +1,10 @@
-# WhatsApp Number Finder
+# WhatsApp Number Finder · WhatsApp接码号码查询
 
 Check WhatsApp SMS number projects by country, listed number type, reference price, stock, and validity. The search is provided by 998SMS and is free to use without an account.
 
-[Open the finder](https://998sms.top/guides/whatsapp-number-finder.html?utm_source=github&utm_medium=referral&utm_campaign=sms_external) · [打开中文查询](https://998sms.top/guides/whatsapp-number-finder.html?lang=zh&utm_source=github&utm_medium=referral&utm_campaign=sms_external)
+免登录查询美国、英国和香港的 WhatsApp 接码项目。按实卡或虚拟号码筛选，核对参考单价、普通库存和有效期。
+
+[Open the finder](https://998sms.top/guides/whatsapp-number-finder.html?utm_source=github&utm_medium=referral&utm_campaign=sms_external) · [WhatsApp接码查询](https://998sms.top/guides/whatsapp-number-finder.html?lang=zh&utm_source=github&utm_medium=referral&utm_campaign=sms_external)
 
 ## What the results show
 
