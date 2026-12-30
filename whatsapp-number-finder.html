@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>WhatsApp Number Finder | 998SMS</title>
+  <meta name="description" content="Check WhatsApp number projects by country, listed SIM type, USDT reference price, available stock and validity. No sign-in required for lookup.">
+  <link rel="canonical" href="https://998sms.top/guides/whatsapp-number-finder.html">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./whatsapp-number-finder.css?v=1">
+  <script type="module" src="./whatsapp-number-finder.js?v=1"></script>
+  <script type="module" src="./sms-external-v1.js?v=github"></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <a class="brand" href="/">998<span>SMS</span></a>
+      <a id="language" class="lang" href="?lang=zh" lang="zh-CN">中文</a>
+    </div>
+  </header>
+  <main class="wrap">
+    <section class="intro" aria-labelledby="title">
+      <h1 id="title" data-copy="title">WhatsApp Number Finder</h1>
+      <p data-copy="intro">Compare country, number type, reference price, stock, and validity before ordering.</p>
+    </section>
+    <section class="panel" aria-labelledby="filters-title">
+      <h2 id="filters-title" data-copy="filters">Find available projects</h2>
+      <form id="filters">
+        <label>
+          <span data-copy="country">Country or region</span>
+          <select id="country" name="country">
+            <option value="US" data-copy="US">United States</option>
+            <option value="UK" data-copy="UK">United Kingdom</option>
+            <option value="HK" data-copy="HK">Hong Kong</option>
+          </select>
+        </label>
+        <label>
+          <span data-copy="type">Number type</span>
+          <select id="type" name="type">
+            <option value="all" data-copy="all">All types</option>
+            <option value="physical-sim" data-copy="physical-sim">Physical SIM</option>
+            <option value="esim" data-copy="esim">eSIM</option>
+            <option value="virtual" data-copy="virtual">Virtual number</option>
+            <option value="unknown" data-copy="unknown">Type unconfirmed</option>
+          </select>
+        </label>
+        <button class="primary" type="submit" data-copy="search">Check availability</button>
+      </form>
+      <p class="note" data-copy="source">Number types come from project labels. Unlabeled projects are marked unconfirmed.</p>
+    </section>
+    <section class="results" aria-labelledby="results-title">
+      <h2 id="results-title" data-copy="results">Results</h2>
+      <p id="status" class="status" role="status"></p>
+      <noscript><p>Enable JavaScript to load current prices and stock. 请启用 JavaScript 查看价格和库存。</p></noscript>
+      <div id="cards" class="cards"></div>
+      <nav id="pages" class="pages" aria-label="Results pages" hidden>
+        <button id="previous" type="button" data-copy="previous">Previous</button>
+        <button id="next" type="button" data-copy="next">Next</button>
+      </nav>
+    </section>
+    <aside class="signup">
+      <p data-copy="orderNote">Check the final price and validity at checkout. Verification eligibility depends on WhatsApp’s rules.</p>
+      <a id="register" class="primary" href="/auth/register?source=sms-guide-en" data-copy="register">Sign up to see purchase options</a>
+    </aside>
+  </main>
+</body>
+</html>
